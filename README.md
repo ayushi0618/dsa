@@ -257,3 +257,4 @@ max palindrome
 | ------- |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ayushi0618/dsa/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 <!---LeetCode Topics End-->
+<!-- streak: 1 -->
